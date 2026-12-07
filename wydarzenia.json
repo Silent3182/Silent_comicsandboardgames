@@ -1,55 +1,7 @@
 {
 "zrodlo": "https://konwenty-poludniowe.pl/konwenty/kalendarz",
-"pobrano": "2026-11-30T06:26:43+00:00",
+"pobrano": "2026-12-07T06:26:20+00:00",
 "wydarzenia": [
-{
-"id": "kp-2067",
-"title": "28. Międzynarodowe Targi Książki w Krakowie 2025",
-"start": "2025-10-23",
-"end": "2025-10-26",
-"city": "Kraków",
-"kat": "Książki",
-"size": "1000-5000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2067-28-miedzynarodowe-targi-ksiazki-w-krakowie-2025"
-},
-{
-"id": "kp-1989",
-"title": "PGA – Poznań Game Arena 2025",
-"start": "2025-10-24",
-"end": "2025-10-26",
-"city": "Poznań",
-"kat": "Gry/E-Sport",
-"size": "powyżej 10000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/1989-pga---poznan-game-arena-2025"
-},
-{
-"id": "kp-2103",
-"title": "Zgorzelecki Konwent Fantastyczny",
-"start": "2025-10-24",
-"end": "2025-10-26",
-"city": "Zgorzelec",
-"kat": "Fantastyka",
-"size": "do 1000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2103-zgorzelecki-konwent-fantastyczny"
-},
-{
-"id": "kp-2131",
-"title": "V Dni Kultury Japońskiej",
-"start": "2025-10-25",
-"end": "2025-10-26",
-"city": "Ełk",
-"kat": "Manga & Anime",
-"size": "do 1000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2131-v-dni-kultury-japonskiej"
-},
 {
 "id": "kp-2068",
 "title": "XXIII Imladris - Krakowski Weekend z Fantastyką",
@@ -2500,7 +2452,7 @@
 },
 {
 "id": "kp-2358",
-"title": "Nordon 2026",
+"title": "Nordcon 2026",
 "start": "2026-12-01",
 "end": "2026-12-06",
 "city": "Jastrzębia Góra",
@@ -2508,7 +2460,7 @@
 "size": "do 1000",
 "free": false,
 "cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2358-nordon-2026"
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2358-nordcon-2026"
 },
 {
 "id": "kp-2200",
@@ -2631,6 +2583,18 @@
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2342-konferencja-larpowa-2027"
 },
 {
+"id": "kp-2364",
+"title": "Pilkon 10.5 Edycja Zimowa",
+"start": "2027-02-27",
+"end": "2027-02-28",
+"city": "Piła",
+"kat": "Fantastyka",
+"size": "do 1000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2364-pilkon-10-5-edycja-zimowa"
+},
+{
 "id": "kp-2334",
 "title": "Grajkon 2027",
 "start": "2027-03-06",
@@ -2665,6 +2629,18 @@
 "free": false,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2349-ahirucon-2027"
+},
+{
+"id": "kp-2363",
+"title": "BookGame 2027",
+"start": "2027-03-19",
+"end": "2027-03-22",
+"city": "Kraków",
+"kat": "Gry planszowe",
+"size": "1000-5000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2363-bookgame-2027"
 },
 {
 "id": "kp-2317",
@@ -2797,6 +2773,18 @@
 "free": true,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2285-rawikon-2027"
+},
+{
+"id": "kp-2365",
+"title": "XI Stalowowolskie Spotkania z Fantastyką",
+"start": "2027-07-03",
+"end": "2027-07-04",
+"city": "Stalowa Wola",
+"kat": "Fantastyka",
+"size": "do 1000",
+"free": true,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2365-xi-stalowowolskie-spotkania-z-fantastyka"
 },
 {
 "id": "kp-2331",
