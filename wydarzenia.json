@@ -1,6 +1,6 @@
 {
 "zrodlo": "https://konwenty-poludniowe.pl/konwenty/kalendarz",
-"pobrano": "2026-12-07T06:26:20+00:00",
+"pobrano": "2026-12-14T07:10:58+00:00",
 "wydarzenia": [
 {
 "id": "kp-2068",
@@ -49,18 +49,6 @@
 "free": true,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2123-ballcon-xvi-edycja"
-},
-{
-"id": "kp-2130",
-"title": "X Gaming Festival 2025",
-"start": "2025-11-08",
-"end": "2025-11-08",
-"city": "Spytkowice",
-"kat": "Gry/E-Sport",
-"size": "do 1000",
-"free": true,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2130-x-gaming-festival-2025"
 },
 {
 "id": "kp-2115",
@@ -2725,6 +2713,18 @@
 "free": false,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2347-namystica-vi-namyslowki-festiwal-fantastyki"
+},
+{
+"id": "kp-2367",
+"title": "Magnificon Expo 2027",
+"start": "2027-05-28",
+"end": "2027-05-30",
+"city": "Kraków",
+"kat": "Manga & Anime",
+"size": "5000-10000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2367-magnificon-expo-2027"
 },
 {
 "id": "kp-2278",
