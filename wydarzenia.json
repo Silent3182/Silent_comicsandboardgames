@@ -1,67 +1,7 @@
 {
 "zrodlo": "https://konwenty-poludniowe.pl/konwenty/kalendarz",
-"pobrano": "2026-12-14T07:10:58+00:00",
+"pobrano": "2026-12-21T06:04:36+00:00",
 "wydarzenia": [
-{
-"id": "kp-2068",
-"title": "XXIII Imladris - Krakowski Weekend z Fantastyką",
-"start": "2025-11-07",
-"end": "2025-11-09",
-"city": "Kraków",
-"kat": "Fantastyka",
-"size": "do 1000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2068-xxiii-imladris-krakowski-weekend-z-fantastyka"
-},
-{
-"id": "kp-1978",
-"title": "Ryucon Silesia 2025",
-"start": "2025-11-08",
-"end": "2025-11-09",
-"city": "Gliwice",
-"kat": "Manga & Anime",
-"size": "1000-5000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/1978-ryucon-silesia-2025"
-},
-{
-"id": "kp-2106",
-"title": "Kappa Matsuri - Weekend z kulturą japońską",
-"start": "2025-11-08",
-"end": "2025-11-09",
-"city": "Kraków",
-"kat": "Manga & Anime",
-"size": "do 1000",
-"free": true,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2106-kappa-matsuri-weekend-z-kultura-japonska"
-},
-{
-"id": "kp-2123",
-"title": "Ballcon XVI edycja",
-"start": "2025-11-08",
-"end": "2025-11-09",
-"city": "Toruń",
-"kat": "Gry planszowe",
-"size": "do 1000",
-"free": true,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2123-ballcon-xvi-edycja"
-},
-{
-"id": "kp-2115",
-"title": "Beton 2025",
-"start": "2025-11-14",
-"end": "2025-11-15",
-"city": "Szczecin",
-"kat": "Komiks",
-"size": "do 1000",
-"free": true,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2115-beton-2025"
-},
 {
 "id": "kp-2141",
 "title": "Festiwal Literatury Azjatyckiej 2025",
@@ -97,18 +37,6 @@
 "free": false,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2107-festyn-spotkan-kultur-bunkasai"
-},
-{
-"id": "kp-2118",
-"title": "Częstochowski Dzień Fantastyki XIII",
-"start": "2025-11-15",
-"end": "2025-11-15",
-"city": "Częstochowa",
-"kat": "Fantastyka",
-"size": "do 1000",
-"free": false,
-"cancelled": false,
-"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2118-czestochowski-dzien-fantastyki-xiii"
 },
 {
 "id": "kp-2136",
@@ -2559,6 +2487,18 @@
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2353-majilove-2027"
 },
 {
+"id": "kp-2372",
+"title": "Gwarkon - Tarnogórski dzień z fantastyką",
+"start": "2027-02-13",
+"end": "2027-02-13",
+"city": "Tarnowskie Góry",
+"kat": "Fantastyka",
+"size": "do 1000",
+"free": true,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2372-gwarkon-tarnogorski-dzien-z-fantastyka"
+},
+{
 "id": "kp-2342",
 "title": "Konferencja Larpowa 2027",
 "start": "2027-02-19",
@@ -2569,6 +2509,18 @@
 "free": false,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2342-konferencja-larpowa-2027"
+},
+{
+"id": "kp-2371",
+"title": "HoyoTrain 2027",
+"start": "2027-02-20",
+"end": "2027-02-21",
+"city": "Chorzów",
+"kat": "Manga & Anime",
+"size": "do 1000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2371-hoyotrain-2027"
 },
 {
 "id": "kp-2364",
@@ -2593,6 +2545,18 @@
 "free": true,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2334-grajkon-2027"
+},
+{
+"id": "kp-2373",
+"title": "Częstochowski Dzień Fantastyki XVIII",
+"start": "2027-03-06",
+"end": "2027-03-06",
+"city": "Częstochowa",
+"kat": "Fantastyka",
+"size": "do 1000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2373-czestochowski-dzien-fantastyki-xviii"
 },
 {
 "id": "kp-2339",
@@ -2691,6 +2655,18 @@
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2329-kon-gres-2027"
 },
 {
+"id": "kp-2366",
+"title": "Śląskie Dni Fantastyki 2027 - Była sobie Baśń",
+"start": "2027-04-17",
+"end": "2027-04-18",
+"city": "Chorzów",
+"kat": "Fantastyka",
+"size": "do 1000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2366-slaskie-dni-fantastyki-2027-byla-sobie-basn"
+},
+{
 "id": "kp-2355",
 "title": "Lajconik 2027 - Krakowskie Dni z Grami Fabularnymi",
 "start": "2027-04-24",
@@ -2725,6 +2701,18 @@
 "free": false,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2367-magnificon-expo-2027"
+},
+{
+"id": "kp-2369",
+"title": "Łódź You Play? Festiwal Gier Planszowych IV",
+"start": "2027-05-28",
+"end": "2027-05-30",
+"city": "Łódź",
+"kat": "Gry planszowe",
+"size": "1000-5000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2369-lodz-you-play-festiwal-gier-planszowych-iv"
 },
 {
 "id": "kp-2278",
@@ -2989,6 +2977,30 @@
 "free": false,
 "cancelled": false,
 "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2350-gdanskie-targi-ksiazki-2027"
+},
+{
+"id": "kp-2368",
+"title": "Copernicon 2027 - Festiwal Fantastyki w Toruniu",
+"start": "2027-09-17",
+"end": "2027-09-19",
+"city": "Toruń",
+"kat": "Fantastyka",
+"size": "1000-5000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2368-copernicon-2027-festiwal-fantastyki-w-toruniu"
+},
+{
+"id": "kp-2370",
+"title": "VII Węgrowski Konwent Fantastyki",
+"start": "2027-09-25",
+"end": "2027-09-26",
+"city": "Wegrow",
+"kat": "Fantastyka",
+"size": "do 1000",
+"free": false,
+"cancelled": false,
+"url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2370-vii-wegrowski-konwent-fantastyki"
 },
 {
 "id": "kp-2338",
